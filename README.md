@@ -1,4 +1,4 @@
-# burn-nope — No Positional Encoding for Burn
+# burn-nope - No Positional Encoding for Burn
 
 [![CI](https://github.com/sehaxe/burn-nope/actions/workflows/ci.yml/badge.svg)](https://github.com/sehaxe/burn-nope/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/burn-nope)](https://crates.io/crates/burn-nope)
@@ -6,7 +6,7 @@
 [![Burn](https://img.shields.io/badge/Burn-0.21-orange.svg)](https://burn.dev)
 
 Pure content-based scaled dot-product attention without positional embeddings
-(Kimi K3). No RoPE rotation — relies on causal masking and content structure.
+(Kimi K3). No RoPE rotation - relies on causal masking and content structure.
 
 > Paper: Kimi K3 (Moonshot, 2026). NoPE in KDA layers.
 
