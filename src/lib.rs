@@ -38,9 +38,7 @@ pub fn nope_attention<B: Backend>(
         scores
     };
 
-    let scores = scores.clone() - scores.clone().max_dim(3);
-    let attn = scores.exp();
-    let attn = attn.clone() / attn.sum_dim(3);
+    let attn = burn::tensor::activation::softmax(scores, 3);
     attn.matmul(v.swap_dims(1, 2)).swap_dims(1, 2)
 }
 
