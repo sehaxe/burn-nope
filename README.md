@@ -28,3 +28,9 @@ let out = nope_attention(q, k, v, false); // bidirectional
 ## License
 
 AGPL-3.0. See [LICENSE](LICENSE).
+
+## Performance
+
+`nope_attention` uses burn's fused `activation::softmax` (one kernel) instead
+of the manual 5-pass max/sub/exp/sum/div chain that the naive implementation
+needs — fewer launches and no redundant `[B,H,T,T]` intermediate passes.
